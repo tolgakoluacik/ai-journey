@@ -2,7 +2,7 @@
 
 ## Day 1 – Python Fundamentals
 
-**Date:** 08.12.2026
+**Date:** 07.12.2026
 
 ### 1. Today's Topics
 
